@@ -1,0 +1,4 @@
+model:HSVDehazeNet step: 50, loss: 2.035479, psnr: 0, ssim: 0, minute:0.78
+model:HSVDehazeNet step: 100, loss: 1.907563, psnr: 0, ssim: 0, minute:1.26
+model:HSVDehazeNet step: 150, loss: 2.098032, psnr: 16.194482641783313, ssim: 0.5915414929389954, minute:1.81
+model:HSVDehazeNet step: 200, loss: 2.071198, psnr: 16.194482641783313, ssim: 0.5915414929389954, minute:2.27
